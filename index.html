@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eleganza — Әйелдер сән әлемі</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">E</div>
+        <div>
+          <h1>Eleganza</h1>
+          <small>Әйелдер сән әлемі</small>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Басты</a></li>
+          <li><a href="#shop">Каталог</a></li>
+          <li><a href="#about">Біз туралы</a></li>
+          <li><a href="#contact">Байланыс</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <input type="search" id="search" placeholder="Іздеу: мысалы, көйлек, сөмке">
+        <button class="icon-btn" id="cartBtn">Себет (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div>
+        <h2>Сән. Ыңғайлылық. Стиль.</h2>
+        <p>Eleganza — заманауи әйелдер үшін сән әлемі. Киім, аяқ киім, сөмке және әшекей бұйымдар — барлығы бір жерде.</p>
+        <a href="#shop" class="cta">Дүкенге өту</a>
+      </div>
+      <aside class="hero-side">
+        <img src="https://images.pexels.com/photos/6311659/pexels-photo-6311659.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Fashion Model">
+      </aside>
+    </section>
+
+    <section id="shop">
+      <div class="controls">
+        <div class="filters">
+          <div class="chip" data-filter="all">Барлығы</div>
+          <div class="chip" data-filter="Clothing">Киім</div>
+          <div class="chip" data-filter="Shoes">Аяқ киім</div>
+          <div class="chip" data-filter="Bags">Сөмкелер</div>
+          <div class="chip" data-filter="Jewelry">Әшекей</div>
+        </div>
+      </div>
+
+      <div id="products" class="grid"></div>
+    </section>
+
+    <section id="about">
+      <div class="two-col">
+        <div>
+          <h3>Біз туралы</h3>
+          <p>“Eleganza” — әйелдерге арналған сән дүкені. Біз ең үздік брендтер мен трендтерді ұсынамыз. Сіздің әр таңдауыңыз — әдемілік пен сапа үйлесімі.</p>
+          <ul>
+            <li>100% түпнұсқа өнімдер</li>
+            <li>Жеңіл қайтару және айырбастау</li>
+            <li>Алматы бойынша тегін жеткізу</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.pexels.com/photos/3613383/pexels-photo-3613383.jpeg?auto=compress&cs=tinysrgb&w=900" alt="about">
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>Байланыс</h3>
+      <p>📞 +7 (777) 123-45-67<br>📧 info@eleganza.kz<br>📸 Instagram: @eleganza.shop</p>
+    </section>
+  </main>
+
+  <div class="cart-drawer" id="cartDrawer">
+    <h3>Себет</h3>
+    <div id="cartList"></div>
+    <div class="cart-footer">
+      <strong>Жалпы: <span id="total">0 ₸</span></strong>
+      <button class="checkout" id="checkoutBtn">Тапсырыс беру</button>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Eleganza — Әйелдер сән әлемі 💖
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
